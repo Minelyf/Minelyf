@@ -12,11 +12,11 @@
 
 #### [BotMux](https://github.com/deepcoldy/botmux) · 开源贡献
 
-让飞书群里的 AI 值完班也能复盘。我参与做了[值班工作台](https://github.com/deepcoldy/botmux/pull/4694)和[每日复盘](https://github.com/deepcoldy/botmux/pull/4427)，把回答里的问题整理成改进建议。建议经人工确认后，还能[把更新后的 Skill 发回原仓库](https://github.com/deepcoldy/botmux/pull/5111)。
+让飞书群里的 AI 值完班能留下执行轨迹，可以实现较为简单的RSI，当然这些留下的Trace能够帮你做更多事情和探索。
 
 #### [Persona](https://github.com/nwverse/persona) · 开源贡献
 
-我参与改进了这款自托管 AI 助手的聊天体验。在网页版粘贴一大段文字，没发就切走了？[切回来，草稿还在](https://github.com/nwverse/persona/pull/21844)。侧边栏里对话太多？在网页版和 Mac 客户端都能[一键在侧边栏找到当前对话](https://github.com/nwverse/persona/pull/27221)。
+我参与改进了这款自托管 AI 助手的聊天体验，我的日常迭代方式是：深度体验，然后找出问题并顺手解决。这让我发现，前端很让人满足，也非常有趣。
 
 ---
 
